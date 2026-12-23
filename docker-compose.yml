@@ -67,6 +67,7 @@ services:
     volumes:
       - ./src:/home/web/html
       - ./vacancy_data/media:/home/web/html/vacancy_api/media
+      - ./vacancy_data/api_cache:/home/web/html/vacancy_api/static/cache
     ports:
       - "8003:8003"
     depends_on:
