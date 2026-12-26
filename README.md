@@ -26,6 +26,10 @@ Vasyworks（賃貸管理システム）をローカル環境で瞬時に構築�
    ```bash
    docker compose up -d --build
    ```
+   ※ 削除する場合は以下のコマンドを実行してください。
+   ```bash
+   docker compose down -v
+   ```
 4. 実行後、下記の要領で動作確認を行ってください。
    1) VasyworksMGR（http://localhost:8001/）をブラウザで開く。
    2) ユーザID「t-kanri」パスワード「guest1234」でログインする。
